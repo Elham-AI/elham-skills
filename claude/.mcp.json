@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "elham": {
+      "type": "http",
+      "url": "https://app.elham.ai/api/openai-mcp/mcp",
+      "oauth": {
+        "clientId": "elham-claude"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "elham",
+  "version": "1.4.0",
+  "description": "Review model activity, annotate predictions and train or retrain tabular models in Elham.",
+  "author": {
+    "name": "Elham AI",
+    "email": "faris@elham.ai",
+    "url": "https://elham.ai"
+  },
+  "homepage": "https://elham.ai",
+  "repository": "https://github.com/Elham-AI/elham-skills",
+  "skills": "./skills/",
+  "license": "MIT",
+  "keywords": [
+    "elham",
+    "automl",
+    "machine-learning",
+    "tabular-data",
+    "predictions"
+  ]
+}
