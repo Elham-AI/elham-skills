@@ -7,6 +7,8 @@ class ClaudePluginTests(unittest.TestCase):
     def test_remote_mcp_and_skill(self):
         root = Path(__file__).resolve().parents[1] / "claude"
         plugin = json.loads((root / ".claude-plugin/plugin.json").read_text())
+        self.assertEqual(plugin["name"], "elham")
+        self.assertEqual(plugin["displayName"], "Elham AutoML")
         server = json.loads((root / ".mcp.json").read_text())["mcpServers"]["elham"]
         self.assertEqual(server["type"], "http")
         self.assertEqual(server["oauth"], {"clientId": "elham-claude"})
