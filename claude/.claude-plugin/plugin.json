@@ -7,6 +7,8 @@
     "email": "faris@elham.ai",
     "url": "https://elham.ai"
   },
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://elham.ai/legal/en/privacy.html",
   "homepage": "https://elham.ai",
   "repository": "https://github.com/Elham-AI/elham-skills",
   "skills": "./skills/",
